@@ -1,0 +1,5 @@
+# local only
+.claude/
+preview/
+__pycache__/
+*.pyc
