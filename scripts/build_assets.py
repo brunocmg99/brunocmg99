@@ -575,11 +575,12 @@ def stack_markdown() -> str:
 
 
 def sync_readme() -> None:
+    """Rewrite the Tech Stack block, if the README currently shows one."""
     md = README.read_text(encoding="utf-8")
     new, n = re.subn(r"(<!-- stack:start -->\n).*?(<!-- stack:end -->)",
                      lambda m: m.group(1) + "\n" + stack_markdown() + "\n" + m.group(2), md, flags=re.S)
-    if n != 1:
-        raise SystemExit("README.md needs exactly one <!-- stack:start --> ... <!-- stack:end --> block")
+    if n > 1:
+        raise SystemExit("README.md has more than one <!-- stack:start --> ... <!-- stack:end --> block")
     if new != md:
         README.write_text(new, encoding="utf-8", newline="\n")
 
