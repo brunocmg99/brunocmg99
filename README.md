@@ -1,5 +1,5 @@
 <!--
-  Profile README of github.com/heisenxl7
+  Profile README of github.com/brunocmg99
   Static artwork: scripts/build_assets.py -> assets/ (it also writes the Tech Stack block below)
   Technology logos: scripts/fetch_logos.py -> assets/logos/ (sources and licenses in assets/logos/SOURCES.md)
   Activity card and snake: .github/workflows/metrics.yml -> branch "output"
@@ -133,13 +133,13 @@ Most of my work runs in private, company-owned environments, so it is described 
 ## GitHub Analytics
 
 <p>
-  <img src="https://raw.githubusercontent.com/heisenxl7/heisenxl7/output/stats.svg" width="100%" alt="Activity card: public contributions, streaks and weekly rhythm">
+  <img src="https://raw.githubusercontent.com/brunocmg99/brunocmg99/output/stats.svg" width="100%" alt="Activity card: public contributions, streaks and weekly rhythm">
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heisenxl7/heisenxl7/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heisenxl7/heisenxl7/output/snake-light.svg">
-  <img src="https://raw.githubusercontent.com/heisenxl7/heisenxl7/output/snake-dark.svg" width="100%" alt="Contribution graph traversed by a purple snake">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brunocmg99/brunocmg99/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brunocmg99/brunocmg99/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/brunocmg99/brunocmg99/output/snake-dark.svg" width="100%" alt="Contribution graph traversed by a purple snake">
 </picture>
 
 <sub>Regenerated daily by GitHub Actions from public contribution data.</sub>
@@ -148,7 +148,7 @@ Most of my work runs in private, company-owned environments, so it is described 
 
 <p>
   <a href="mailto:heisenxl7@gmail.com"><img src="assets/buttons/email.svg" width="252" height="60" alt="Email: heisenxl7@gmail.com"></a>
-  <a href="https://github.com/heisenxl7"><img src="assets/buttons/github.svg" width="252" height="60" alt="GitHub: github.com/heisenxl7"></a>
+  <a href="https://github.com/brunocmg99"><img src="assets/buttons/github.svg" width="252" height="60" alt="GitHub: github.com/brunocmg99"></a>
 </p>
 
 <p>

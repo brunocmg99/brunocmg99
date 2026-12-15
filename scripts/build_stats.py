@@ -1,6 +1,6 @@
 """Generate the profile activity card (stats.svg) from public GitHub data.
 
-Usage:  python scripts/build_stats.py --user heisenxl7 --out dist
+Usage:  python scripts/build_stats.py --user brunocmg99 --out dist
 
 With GITHUB_TOKEN set (GitHub Actions) the contribution calendar comes from the
 GraphQL API; without it, from the public contributions page, which is enough

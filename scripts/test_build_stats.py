@@ -67,11 +67,11 @@ class SeriesTests(unittest.TestCase):
 class LanguageTests(unittest.TestCase):
     def test_languages_excludes_profile_repo_and_forks(self):
         repos = [
-            {"name": "heisenxl7", "fork": False, "languages": {"Python": 9000}},
+            {"name": "brunocmg99", "fork": False, "languages": {"Python": 9000}},
             {"name": "fork-of-x", "fork": True, "languages": {"Go": 5000}},
             {"name": "app", "fork": False, "languages": {"JavaScript": 300, "CSS": 100}},
         ]
-        self.assertEqual(bs.aggregate_languages(repos, exclude={"heisenxl7"}),
+        self.assertEqual(bs.aggregate_languages(repos, exclude={"brunocmg99"}),
                          [("JavaScript", 0.75), ("CSS", 0.25)])
 
     def test_languages_groups_tail_as_other(self):

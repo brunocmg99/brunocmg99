@@ -715,7 +715,7 @@ def main() -> None:
         if stale.name not in made:
             stale.unlink()
     write("buttons/email.svg", button("Email", "heisenxl7@gmail.com", email_icon()))
-    write("buttons/github.svg", button("GitHub", "github.com/heisenxl7", github_icon()))
+    write("buttons/github.svg", button("GitHub", "github.com/brunocmg99", github_icon()))
     sync_readme()
 
 
